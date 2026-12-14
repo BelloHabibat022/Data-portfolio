@@ -1,15 +1,17 @@
 # My Portfolio
 
-A portfolio of data analysis projects demonstrating data cleaning, analysis, and visualization using Excel and Power BI.
+Welcome to my Data Analytics Portfolio!
+
+I share projects that reflect my practical experience in analysing data, uncovering meaningful insights, and turning information into actionable business decisions using Excel, SQL, and Power BI.
 
 ## About Me
-I am a Data Analyst with a background in Biochemistry, experienced in using Excel and Power BI to analyze data and build interactive dashboards that support data-driven decision-making.
+I am a Data Analyst with a background in Biochemistry, experienced in using Excel, SQL, and Power BI to analyze data and build interactive dashboards that support           data-driven decision-making.
 
 ## Skills
-- Excel
-- Power BI
-- PowerPoint
-- Data Visualization
+
+DATA ANALYSIS: Microsoft Excel, SQL, Power Query.
+VISUALIZATION AND REPORTING: Power BI, PowerPoint
+SOFT SKILLS: Leadership, Teamwork, Critical Thinking, Time management and organization, Record keeping and documentation
 
 ## Projects
 
