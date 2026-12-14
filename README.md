@@ -9,9 +9,9 @@ I am a Data Analyst with a background in Biochemistry, experienced in using Exce
 
 ## Skills
 
-DATA ANALYSIS: Microsoft Excel, SQL, Power Query.
-VISUALIZATION AND REPORTING: Power BI, PowerPoint
-SOFT SKILLS: Leadership, Teamwork, Critical Thinking, Time management and organization, Record keeping and documentation
+- DATA ANALYSIS: Microsoft Excel, SQL, Power Query.
+- VISUALIZATION AND REPORTING: Power BI, PowerPoint
+- SOFT SKILLS: Leadership, Teamwork, Critical Thinking, Time management and organization, Record keeping and documentation
 
 ## Projects
 
